@@ -837,7 +837,7 @@
   "colour": "3a6ea8",
   "tucks": false,
   "shelf": "shirt",
-  "level": 41
+  "level": 42
  },
  {
   "id": "top_blazer",
@@ -847,7 +847,7 @@
   "colour": "3b4c7a",
   "tucks": false,
   "shelf": "shirt",
-  "level": 42
+  "level": 43
  },
  {
   "id": "top_songket",
@@ -857,7 +857,7 @@
   "colour": "7a2338",
   "tucks": false,
   "shelf": "shirt",
-  "level": 45
+  "level": 46
  },
  {
   "id": "pants_old",
@@ -917,7 +917,7 @@
   "colour": "7d7a55",
   "tucks": false,
   "shelf": "pants",
-  "level": 15
+  "level": 16
  },
  {
   "id": "pants_skirt",
@@ -927,7 +927,7 @@
   "colour": "2f6f74",
   "tucks": false,
   "shelf": "skirt",
-  "level": 12
+  "level": 13
  },
  {
   "id": "pants_office",
@@ -937,7 +937,7 @@
   "colour": "373d4c",
   "tucks": false,
   "shelf": "pants",
-  "level": 27
+  "level": 28
  },
  {
   "id": "pants_songket",
@@ -947,7 +947,7 @@
   "colour": "7a2338",
   "tucks": false,
   "shelf": "skirt",
-  "level": 29
+  "level": 30
  },
  {
   "id": "shoes_slipper",
@@ -1259,7 +1259,7 @@
   "designer": "Suprim",
   "tucks": true,
   "shelf": "tshirt",
-  "level": 43
+  "level": 44
  },
  {
   "id": "top_belacan",
@@ -1270,7 +1270,7 @@
   "designer": "Belacan",
   "tucks": false,
   "shelf": "shirt",
-  "level": 46
+  "level": 47
  },
  {
   "id": "top_lapis",
@@ -1281,7 +1281,7 @@
   "designer": "Luwi Viton",
   "tucks": false,
   "shelf": "shirt",
-  "level": 47
+  "level": 48
  },
  {
   "id": "pants_lapis",
@@ -1292,7 +1292,7 @@
   "designer": "Luwi Viton",
   "tucks": false,
   "shelf": "pants",
-  "level": 30
+  "level": 31
  },
  {
   "id": "shoes_belacan",
@@ -1530,7 +1530,7 @@
   "colour": "2f3444",
   "shelf": "jeans",
   "tucks": false,
-  "level": 10
+  "level": 11
  },
  {
   "id": "jeans_baggy",
@@ -1540,7 +1540,7 @@
   "colour": "7f9cc0",
   "shelf": "jeans",
   "tucks": false,
-  "level": 13
+  "level": 14
  },
  {
   "id": "jeans_ripped",
@@ -1550,7 +1550,7 @@
   "colour": "5f82ad",
   "shelf": "jeans",
   "tucks": false,
-  "level": 18
+  "level": 19
  },
  {
   "id": "jeans_ripbaggy",
@@ -1560,7 +1560,7 @@
   "colour": "a9bfd6",
   "shelf": "jeans",
   "tucks": false,
-  "level": 22
+  "level": 23
  },
  {
   "id": "skirt_denim",
@@ -1604,7 +1604,7 @@
   "shelf": "skirt",
   "tuck": true,
   "tucks": false,
-  "level": 11
+  "level": 12
  },
  {
   "id": "skirt_tulle",
@@ -1615,7 +1615,7 @@
   "shelf": "skirt",
   "tuck": true,
   "tucks": false,
-  "level": 21
+  "level": 22
  },
  {
   "id": "skirt_tier",
@@ -1626,7 +1626,7 @@
   "shelf": "skirt",
   "tuck": true,
   "tucks": false,
-  "level": 28
+  "level": 29
  },
  {
   "id": "dress_sun",
@@ -1725,7 +1725,7 @@
   "shelf": "dress",
   "full": true,
   "tucks": false,
-  "level": 44
+  "level": 45
  },
  {
   "id": "dress_channal",
@@ -1737,7 +1737,7 @@
   "full": true,
   "designer": "Channal",
   "tucks": false,
-  "level": 48
+  "level": 49
  },
  {
   "id": "hat_fitted",
@@ -1837,7 +1837,7 @@
   "colour": "2f3f5f",
   "shelf": "jeans",
   "tucks": false,
-  "level": 16
+  "level": 17
  },
  {
   "id": "jeans_wide",
@@ -1847,7 +1847,7 @@
   "colour": "8fb0cf",
   "shelf": "jeans",
   "tucks": false,
-  "level": 17
+  "level": 18
  },
  {
   "id": "jeans_carpenter",
@@ -1857,7 +1857,7 @@
   "colour": "c4a274",
   "shelf": "jeans",
   "tucks": false,
-  "level": 20
+  "level": 21
  },
  {
   "id": "jeans_star",
@@ -1867,7 +1867,7 @@
   "colour": "6b8fb8",
   "shelf": "jeans",
   "tucks": false,
-  "level": 26
+  "level": 27
  },
  {
   "id": "jeans_two",
@@ -1877,7 +1877,7 @@
   "colour": "3b4c6e",
   "shelf": "jeans",
   "tucks": false,
-  "level": 23
+  "level": 24
  },
  {
   "id": "tudung_shawl",
@@ -1979,7 +1979,7 @@
   "shelf": "skirt",
   "tuck": true,
   "tucks": false,
-  "level": 24
+  "level": 25
  },
  {
   "id": "skirt_satin",
@@ -1990,7 +1990,7 @@
   "shelf": "skirt",
   "tuck": true,
   "tucks": false,
-  "level": 14
+  "level": 15
  },
  {
   "id": "jeans_flower",
@@ -2000,7 +2000,7 @@
   "colour": "9dbad4",
   "shelf": "jeans",
   "tucks": false,
-  "level": 25
+  "level": 26
  },
  {
   "id": "pants_check",
@@ -2010,6 +2010,26 @@
   "colour": "a08a6a",
   "shelf": "pants",
   "tucks": false,
-  "level": 19
+  "level": 20
+ },
+ {
+  "id": "top_samping",
+  "name": "Baju Melayu & samping",
+  "slot": "top",
+  "price": 260,
+  "colour": "3f8f6d",
+  "shelf": "shirt",
+  "tucks": false,
+  "level": 41
+ },
+ {
+  "id": "pants_melayu",
+  "name": "Baju Melayu trousers",
+  "slot": "pants",
+  "price": 70,
+  "colour": "3f8f6d",
+  "shelf": "pants",
+  "tucks": false,
+  "level": 10
  }
 ]
