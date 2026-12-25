@@ -1,0 +1,7 @@
+Kolumpo
+© 2026 mhdafqqq. All rights reserved.
+
+The game, its art, sounds, words and code may not be copied, changed, reposted or sold without written permission.
+Playing it is free.
+
+Made by others, under their own licences: Three.js (MIT licence), the Fredoka font (OFL, see OFL-Fredoka.txt), GameAnalytics.

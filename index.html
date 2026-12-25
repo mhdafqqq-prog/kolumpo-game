@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- (c) 2026 mhdafqqq. All rights reserved. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Kolumpo</title>
+<meta name="copyright" content="© 2026 mhdafqqq. All rights reserved.">
+<meta name="claude:search" content="Kolumpo is a cozy life sim game seen from a corner view. You start in a run-down rented room and decorate it: buy, move, turn and sell furniture, change wallpaper and floors, adopt pets, grow the home and dress your character. Made for phones, held upright.">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/" } }</script>
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.core.min.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/postprocessing/EffectComposer.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/postprocessing/Pass.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/postprocessing/MaskPass.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/postprocessing/ShaderPass.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/postprocessing/GTAOPass.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/postprocessing/UnrealBloomPass.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/postprocessing/OutputPass.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/shaders/CopyShader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/shaders/GTAOShader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/shaders/PoissonDenoiseShader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/shaders/LuminosityHighPassShader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/shaders/OutputShader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/math/SimplexNoise.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/loaders/GLTFLoader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/utils/SkeletonUtils.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/utils/BufferGeometryUtils.js">
+<link rel="modulepreload" href="js/camera.js">
+<link rel="modulepreload" href="js/clock.js">
+<link rel="modulepreload" href="js/count.js">
+<link rel="modulepreload" href="js/hands.js">
+<link rel="modulepreload" href="js/home.js">
+<link rel="modulepreload" href="js/look.js">
+<link rel="modulepreload" href="js/main.js">
+<link rel="modulepreload" href="js/models.js">
+<link rel="modulepreload" href="js/pause.js">
+<link rel="modulepreload" href="js/payslip.js">
+<link rel="modulepreload" href="js/phone.js">
+<link rel="modulepreload" href="js/phone_art.js">
+<link rel="modulepreload" href="js/photos.js">
+<link rel="modulepreload" href="js/pics.js">
+<link rel="modulepreload" href="js/play.js">
+<link rel="modulepreload" href="js/room.js">
+<link rel="modulepreload" href="js/sound.js">
+<link rel="modulepreload" href="js/story.js">
+<link rel="modulepreload" href="js/story_sets.js">
+<link rel="modulepreload" href="js/ui.js">
+<link rel="modulepreload" href="js/view.js">
+<link rel="modulepreload" href="js/walkers.js">
+<link rel="modulepreload" href="js/job_art.js">
+<link rel="modulepreload" href="js/home_art.js">
+<link rel="modulepreload" href="js/wallpapers.js">
+<link rel="modulepreload" href="settings.js">
+<link rel="modulepreload" href="text.js">
+<script>try { if (!localStorage.getItem("kampito.home") && !/"done":true/.test(localStorage.getItem("kampito.story"))) document.head.append(Object.assign(document.createElement("link"), { rel: "preload", as: "fetch", crossOrigin: "anonymous", href: "models/kampung.glb" })); } catch { /* it loads a bit later */ }</script>
+</head>
+<body>
+<main id="game">
+  <div id="stage"></div>
+  <div id="clock"></div>
+  <div id="money"></div>
+  <button id="me" class="round" aria-label="Change your character"></button>
+  <button id="stop" class="round"></button>
+  <button id="pin" hidden></button>
+  <button id="zzz" hidden>Zzz</button>
+  <button id="parcel" hidden></button>
+  <div id="home-row"><button id="open" class="big red">My things</button><button id="get-phone" class="big"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="5" width="22" height="38" rx="5" fill="#3a3048"/><path fill="#bfdcd6" d="M16.5 11h15v25h-15z"/><path fill="#82b496" d="M16.5 27q7-6 15 0v9h-15z"/></svg><i class="dot-new" hidden></i></button></div>
+  <div id="tools"></div>
+  <section id="shop"><div id="handle"><i></i></div><div id="cats"></div><div id="shelf"><div id="dots"></div><div id="cards"></div></div></section>
+  <section id="hold"><h2></h2><p></p><div></div></section>
+  <div id="near"></div>
+  <div id="menu"></div>
+  <div id="shade" hidden></div>
+  <section id="phone" role="dialog" aria-modal="true" tabindex="-1"></section>
+  <section id="job" hidden></section>
+  <section id="slip" role="dialog" aria-modal="true" hidden></section>
+  <div id="ask" class="ask" hidden><div><h2></h2><p></p><ul hidden></ul><div></div></div></div>
+  <section id="pause" role="dialog" aria-modal="true" hidden></section>
+  <section id="story" aria-live="polite" hidden></section>
+  <div id="dark"><h1></h1><p></p></div>
+  <button id="note" role="status" inert></button>
+  <div id="toast" role="status"></div>
+  <button id="skip" hidden>Skip</button>
+  <div id="loading"><h1>Kolumpo</h1><div><i></i></div><p>Opening the door</p><button id="play" class="big red" hidden></button></div>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
