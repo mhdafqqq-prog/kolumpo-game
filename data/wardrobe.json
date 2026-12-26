@@ -956,7 +956,7 @@
   "price": 0,
   "colour": "3f7fc0",
   "tucks": false,
-  "shelf": "shoes",
+  "shelf": "flip",
   "level": 1
  },
  {
@@ -966,8 +966,8 @@
   "price": 15,
   "colour": "2b2c33",
   "tucks": false,
-  "shelf": "shoes",
-  "level": 2
+  "shelf": "sneakers",
+  "level": 3
  },
  {
   "id": "shoes_canvas",
@@ -976,8 +976,8 @@
   "price": 40,
   "colour": "f1ece0",
   "tucks": false,
-  "shelf": "shoes",
-  "level": 3
+  "shelf": "sneakers",
+  "level": 6
  },
  {
   "id": "shoes_sport",
@@ -986,8 +986,8 @@
   "price": 120,
   "colour": "d8493a",
   "tucks": false,
-  "shelf": "shoes",
-  "level": 4
+  "shelf": "sneakers",
+  "level": 11
  },
  {
   "id": "shoes_boots",
@@ -996,8 +996,8 @@
   "price": 190,
   "colour": "a8713e",
   "tucks": false,
-  "shelf": "shoes",
-  "level": 5
+  "shelf": "boots",
+  "level": 16
  },
  {
   "id": "shoes_leather",
@@ -1006,8 +1006,8 @@
   "price": 280,
   "colour": "3a2620",
   "tucks": false,
-  "shelf": "shoes",
-  "level": 6
+  "shelf": "loafers",
+  "level": 24
  },
  {
   "id": "shoes_gold",
@@ -1016,8 +1016,8 @@
   "price": 1500,
   "colour": "e3b23c",
   "tucks": false,
-  "shelf": "shoes",
-  "level": 7
+  "shelf": "sneakers",
+  "level": 30
  },
  {
   "id": "hat_clip",
@@ -1218,7 +1218,7 @@
   "colour": "cf3c2c",
   "tucks": false,
   "shelf": "bag",
-  "level": 3
+  "level": 5
  },
  {
   "id": "hand_phone",
@@ -1237,8 +1237,8 @@
   "price": 160,
   "colour": "c0915f",
   "tucks": false,
-  "shelf": "hand",
-  "level": 3
+  "shelf": "handbag",
+  "level": 4
  },
  {
   "id": "hand_kopi",
@@ -1302,8 +1302,8 @@
   "colour": "f1ece0",
   "designer": "Belacan",
   "tucks": false,
-  "shelf": "shoes",
-  "level": 9
+  "shelf": "sneakers",
+  "level": 35
  },
  {
   "id": "shoes_guli",
@@ -1313,8 +1313,8 @@
   "colour": "2f5a48",
   "designer": "Guli",
   "tucks": false,
-  "shelf": "shoes",
-  "level": 8
+  "shelf": "loafers",
+  "level": 33
  },
  {
   "id": "hat_guli",
@@ -1347,7 +1347,7 @@
   "designer": "Luwi Viton",
   "tucks": false,
   "shelf": "bag",
-  "level": 4
+  "level": 8
  },
  {
   "id": "bag_canai",
@@ -1358,7 +1358,7 @@
   "designer": "Channal",
   "tucks": false,
   "shelf": "bag",
-  "level": 5
+  "level": 9
  },
  {
   "id": "neck_diamond",
@@ -2031,5 +2031,450 @@
   "shelf": "pants",
   "tucks": false,
   "level": 10
+ },
+ {
+  "id": "shoes_jepun",
+  "name": "Selipar Jepun",
+  "slot": "shoes",
+  "price": 6,
+  "colour": "3f7fc0",
+  "shelf": "flip",
+  "tucks": false,
+  "level": 2
+ },
+ {
+  "id": "shoes_flipflower",
+  "name": "Flower flip flops",
+  "slot": "shoes",
+  "price": 28,
+  "colour": "e58f86",
+  "shelf": "flip",
+  "tucks": false,
+  "level": 4
+ },
+ {
+  "id": "shoes_flipthick",
+  "name": "Platform flip flops",
+  "slot": "shoes",
+  "price": 65,
+  "colour": "3a3944",
+  "lift": 0.03,
+  "shelf": "flip",
+  "tucks": false,
+  "level": 7
+ },
+ {
+  "id": "shoes_hermas",
+  "name": "Hermas slides",
+  "slot": "shoes",
+  "price": 2200,
+  "colour": "dd7c30",
+  "designer": "Hermas",
+  "shelf": "flip",
+  "tucks": false,
+  "level": 31
+ },
+ {
+  "id": "shoes_block",
+  "name": "Block heels",
+  "slot": "shoes",
+  "price": 150,
+  "colour": "cf5f45",
+  "shelf": "heels",
+  "lift": 0.066,
+  "tucks": false,
+  "level": 12
+ },
+ {
+  "id": "shoes_stiletto",
+  "name": "Pointed heels",
+  "slot": "shoes",
+  "price": 260,
+  "colour": "2b2a33",
+  "shelf": "heels",
+  "lift": 0.066,
+  "tucks": false,
+  "level": 22
+ },
+ {
+  "id": "shoes_strappy",
+  "name": "Strappy heels",
+  "slot": "shoes",
+  "price": 320,
+  "colour": "e0ad3c",
+  "shelf": "heels",
+  "lift": 0.066,
+  "tucks": false,
+  "level": 26
+ },
+ {
+  "id": "shoes_wedge",
+  "name": "Rotan wedges",
+  "slot": "shoes",
+  "price": 190,
+  "colour": "f3ead8",
+  "shelf": "heels",
+  "lift": 0.066,
+  "tucks": false,
+  "level": 17
+ },
+ {
+  "id": "shoes_praduh",
+  "name": "Praduh chunky loafers",
+  "slot": "shoes",
+  "price": 3200,
+  "colour": "2f2e38",
+  "designer": "Praduh",
+  "lift": 0.03,
+  "shelf": "loafers",
+  "tucks": false,
+  "level": 34
+ },
+ {
+  "id": "shoes_dioh",
+  "name": "Dioh slingbacks",
+  "slot": "shoes",
+  "price": 4200,
+  "colour": "f3e8d2",
+  "shelf": "heels",
+  "designer": "Dioh",
+  "lift": 0.066,
+  "tucks": false,
+  "level": 37
+ },
+ {
+  "id": "shoes_channal",
+  "name": "Channal two-tone heels",
+  "slot": "shoes",
+  "price": 5200,
+  "colour": "ead7b8",
+  "shelf": "heels",
+  "designer": "Channal",
+  "lift": 0.066,
+  "tucks": false,
+  "level": 39
+ },
+ {
+  "id": "shoes_lubutang",
+  "name": "Lubutang red soles",
+  "slot": "shoes",
+  "price": 6500,
+  "colour": "2b2a33",
+  "shelf": "heels",
+  "designer": "Lubutang",
+  "lift": 0.08,
+  "tucks": false,
+  "level": 41
+ },
+ {
+  "id": "shoes_skate",
+  "name": "Skate shoes",
+  "slot": "shoes",
+  "price": 95,
+  "colour": "2f3440",
+  "shelf": "sneakers",
+  "tucks": false,
+  "level": 10
+ },
+ {
+  "id": "shoes_retro",
+  "name": "Retro runners",
+  "slot": "shoes",
+  "price": 260,
+  "colour": "4f7f6b",
+  "shelf": "sneakers",
+  "tucks": false,
+  "level": 23
+ },
+ {
+  "id": "shoes_balen",
+  "name": "Balenciyaya big runners",
+  "slot": "shoes",
+  "price": 4800,
+  "colour": "d9d4c8",
+  "designer": "Balenciyaya",
+  "lift": 0.024,
+  "shelf": "sneakers",
+  "tucks": false,
+  "level": 38
+ },
+ {
+  "id": "shoes_luwi",
+  "name": "Luwi Viton trainers",
+  "slot": "shoes",
+  "price": 5200,
+  "colour": "f4efe4",
+  "designer": "Luwi Viton",
+  "shelf": "sneakers",
+  "tucks": false,
+  "level": 40
+ },
+ {
+  "id": "shoes_hightop",
+  "name": "High tops",
+  "slot": "shoes",
+  "price": 180,
+  "colour": "c8433a",
+  "shelf": "sneakers",
+  "tucks": false,
+  "level": 15
+ },
+ {
+  "id": "shoes_ball",
+  "name": "Basketball shoes",
+  "slot": "shoes",
+  "price": 380,
+  "colour": "2f5f9e",
+  "shelf": "sneakers",
+  "tucks": false,
+  "level": 29
+ },
+ {
+  "id": "shoes_court",
+  "name": "White court shoes",
+  "slot": "shoes",
+  "price": 150,
+  "colour": "f6f1e6",
+  "shelf": "sneakers",
+  "tucks": false,
+  "level": 13
+ },
+ {
+  "id": "shoes_slipon",
+  "name": "Checked slip-ons",
+  "slot": "shoes",
+  "price": 70,
+  "colour": "2b2a33",
+  "shelf": "sneakers",
+  "tucks": false,
+  "level": 8
+ },
+ {
+  "id": "loafer_penny",
+  "name": "Penny loafers",
+  "slot": "shoes",
+  "price": 160,
+  "colour": "7a4229",
+  "shelf": "loafers",
+  "tucks": false,
+  "level": 14
+ },
+ {
+  "id": "loafer_tassel",
+  "name": "Tassel loafers",
+  "slot": "shoes",
+  "price": 240,
+  "colour": "6a2530",
+  "shelf": "loafers",
+  "tucks": false,
+  "level": 21
+ },
+ {
+  "id": "loafer_suede",
+  "name": "Suede driving shoes",
+  "slot": "shoes",
+  "price": 190,
+  "colour": "47618a",
+  "shelf": "loafers",
+  "tucks": false,
+  "level": 18
+ },
+ {
+  "id": "loafer_luwi",
+  "name": "Luwi Viton loafers",
+  "slot": "shoes",
+  "price": 3600,
+  "colour": "5c3c2a",
+  "designer": "Luwi Viton",
+  "shelf": "loafers",
+  "tucks": false,
+  "level": 36
+ },
+ {
+  "id": "shoes_oxford",
+  "name": "Office lace-ups",
+  "slot": "shoes",
+  "price": 220,
+  "colour": "2e2b33",
+  "shelf": "loafers",
+  "tucks": false,
+  "level": 20
+ },
+ {
+  "id": "shoes_monk",
+  "name": "Double buckle shoes",
+  "slot": "shoes",
+  "price": 320,
+  "colour": "9a5a34",
+  "shelf": "loafers",
+  "tucks": false,
+  "level": 27
+ },
+ {
+  "id": "shoes_capal",
+  "name": "Capal",
+  "slot": "shoes",
+  "price": 35,
+  "colour": "6b3d26",
+  "shelf": "flip",
+  "tucks": false,
+  "level": 5
+ },
+ {
+  "id": "shoes_twostrap",
+  "name": "Two-strap sandals",
+  "slot": "shoes",
+  "price": 75,
+  "colour": "8a6a4c",
+  "shelf": "flip",
+  "tucks": false,
+  "level": 9
+ },
+ {
+  "id": "boots_chelsea",
+  "name": "Chelsea boots",
+  "slot": "shoes",
+  "price": 280,
+  "colour": "3b2a24",
+  "shelf": "boots",
+  "tucks": false,
+  "level": 25
+ },
+ {
+  "id": "boots_desert",
+  "name": "Suede desert boots",
+  "slot": "shoes",
+  "price": 210,
+  "colour": "c29a66",
+  "shelf": "boots",
+  "tucks": false,
+  "level": 19
+ },
+ {
+  "id": "boots_work",
+  "name": "Work boots",
+  "slot": "shoes",
+  "price": 340,
+  "colour": "d09a4e",
+  "shelf": "boots",
+  "tucks": false,
+  "level": 28
+ },
+ {
+  "id": "boots_combat",
+  "name": "Dr. Martabak boots",
+  "slot": "shoes",
+  "price": 2600,
+  "colour": "2e2c34",
+  "designer": "Dr. Martabak",
+  "shelf": "boots",
+  "tucks": false,
+  "level": 32
+ },
+ {
+  "id": "bag_mengkuang",
+  "name": "Mengkuang basket",
+  "slot": "hand",
+  "price": 45,
+  "colour": "4f9a78",
+  "shelf": "handbag",
+  "tucks": false,
+  "level": 3
+ },
+ {
+  "id": "bag_rotan",
+  "name": "Round rotan bag",
+  "slot": "bag",
+  "price": 85,
+  "colour": "d3a25e",
+  "shelf": "bag",
+  "tucks": false,
+  "level": 3
+ },
+ {
+  "id": "bag_heart",
+  "name": "Heart bag",
+  "slot": "bag",
+  "price": 110,
+  "colour": "d9566a",
+  "shelf": "bag",
+  "tucks": false,
+  "level": 4
+ },
+ {
+  "id": "bag_bucket",
+  "name": "Bucket bag",
+  "slot": "bag",
+  "price": 140,
+  "colour": "8f9a6b",
+  "shelf": "bag",
+  "tucks": false,
+  "level": 6
+ },
+ {
+  "id": "bag_jakmus",
+  "name": "Jakmus tiny bag",
+  "slot": "hand",
+  "price": 2400,
+  "colour": "f0b93c",
+  "designer": "Jakmus",
+  "shelf": "handbag",
+  "tucks": false,
+  "level": 5
+ },
+ {
+  "id": "bag_praduh",
+  "name": "Praduh nylon bag",
+  "slot": "bag",
+  "price": 5500,
+  "colour": "33343d",
+  "designer": "Praduh",
+  "shelf": "bag",
+  "tucks": false,
+  "level": 7
+ },
+ {
+  "id": "bag_luwiduffel",
+  "name": "Luwi Viton barrel bag",
+  "slot": "hand",
+  "price": 7600,
+  "colour": "6b4a35",
+  "designer": "Luwi Viton",
+  "shelf": "handbag",
+  "tucks": false,
+  "level": 6
+ },
+ {
+  "id": "bag_guli",
+  "name": "Guli bamboo bag",
+  "slot": "hand",
+  "price": 8800,
+  "colour": "2f5a48",
+  "designer": "Guli",
+  "shelf": "handbag",
+  "tucks": false,
+  "level": 7
+ },
+ {
+  "id": "bag_dioh",
+  "name": "Lady Dioh bag",
+  "slot": "hand",
+  "price": 14000,
+  "colour": "e9a9ae",
+  "designer": "Dioh",
+  "shelf": "handbag",
+  "tucks": false,
+  "level": 8
+ },
+ {
+  "id": "bag_hermas",
+  "name": "Hermas Birkat bag",
+  "slot": "hand",
+  "price": 24000,
+  "colour": "d9752b",
+  "designer": "Hermas",
+  "shelf": "handbag",
+  "tucks": false,
+  "level": 9
  }
 ]
