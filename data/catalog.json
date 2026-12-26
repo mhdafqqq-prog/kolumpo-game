@@ -193,4 +193,15 @@
 {"id":"fridge_suprim","name":"Suprim mini fridge","cat":"Fridge","price":3200,"w":2,"d":2,"style":""},
 {"id":"turntable","name":"Record player","cat":"Hobby","price":520,"w":3,"d":2,"style":""},
 {"id":"piano","name":"Piano","cat":"Hobby","price":2400,"w":6,"d":3,"style":""},
-{"id":"arcade","name":"Arcade machine","cat":"Hobby","price":2200,"w":3,"d":3,"style":"","light":[1.15,0.5,"#8fd8ff",0.35]}]
+{"id":"arcade","name":"Arcade machine","cat":"Hobby","price":2200,"w":3,"d":3,"style":"","light":[1.15,0.5,"#8fd8ff",0.35]},
+{"id":"table_cafe","name":"Cafe table","cat":"Dining","price":140,"w":3,"d":3,"surface":0.741,"style":""},
+{"id":"chair_cafe","name":"Cafe chair","cat":"Dining","price":60,"w":2,"d":2,"style":""},
+{"id":"chair_oak","name":"Muji dining chair","cat":"Dining","price":130,"w":2,"d":2,"style":"Muji"},
+{"id":"bench_oak","name":"Muji dining bench","cat":"Dining","price":180,"w":5,"d":2,"style":"Muji"},
+{"id":"table_rotan","name":"Rotan dining table","cat":"Dining","price":360,"w":4,"d":4,"surface":0.74,"style":""},
+{"id":"chair_rotan","name":"Rotan dining chair","cat":"Dining","price":150,"w":2,"d":2,"style":""},
+{"id":"chair_teakdine","name":"Teak dining chair","cat":"Dining","price":240,"w":2,"d":2,"style":"Wooden"},
+{"id":"table_walnut","name":"Walnut dining table","cat":"Dining","price":1950,"w":8,"d":4,"surface":0.738,"style":"Modern"},
+{"id":"chair_walnut","name":"Walnut dining chair","cat":"Dining","price":320,"w":2,"d":2,"style":"Modern"},
+{"id":"table_marbel","name":"Marble and gold table","cat":"Dining","price":4800,"w":8,"d":4,"surface":0.746,"style":""},
+{"id":"chair_velvet","name":"Velvet dining chair","cat":"Dining","price":680,"w":2,"d":2,"style":""}]
