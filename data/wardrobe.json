@@ -757,7 +757,7 @@
   "colour": "d8564a",
   "tucks": true,
   "shelf": "tshirt",
-  "level": 2
+  "level": 3
  },
  {
   "id": "top_jersey",
@@ -767,7 +767,7 @@
   "colour": "f2b632",
   "tucks": true,
   "shelf": "tshirt",
-  "level": 5
+  "level": 6
  },
  {
   "id": "top_check",
@@ -777,7 +777,7 @@
   "colour": "c9544a",
   "tucks": true,
   "shelf": "shirt",
-  "level": 10
+  "level": 11
  },
  {
   "id": "top_flower",
@@ -787,7 +787,7 @@
   "colour": "2f9aa0",
   "tucks": true,
   "shelf": "shirt",
-  "level": 13
+  "level": 14
  },
  {
   "id": "top_hoodie",
@@ -797,7 +797,7 @@
   "colour": "e9a936",
   "tucks": false,
   "shelf": "shirt",
-  "level": 27
+  "level": 28
  },
  {
   "id": "top_office",
@@ -807,7 +807,7 @@
   "colour": "b9d3ea",
   "tucks": true,
   "shelf": "shirt",
-  "level": 32
+  "level": 33
  },
  {
   "id": "top_melayu",
@@ -817,7 +817,7 @@
   "colour": "3f8f6d",
   "tucks": false,
   "shelf": "shirt",
-  "level": 35
+  "level": 36
  },
  {
   "id": "top_kurung",
@@ -827,7 +827,7 @@
   "colour": "8f4f8c",
   "tucks": true,
   "shelf": "blouse",
-  "level": 36
+  "level": 37
  },
  {
   "id": "top_jacket",
@@ -837,7 +837,7 @@
   "colour": "3a6ea8",
   "tucks": false,
   "shelf": "shirt",
-  "level": 42
+  "level": 43
  },
  {
   "id": "top_blazer",
@@ -847,7 +847,7 @@
   "colour": "3b4c7a",
   "tucks": false,
   "shelf": "shirt",
-  "level": 43
+  "level": 44
  },
  {
   "id": "top_songket",
@@ -857,7 +857,7 @@
   "colour": "7a2338",
   "tucks": false,
   "shelf": "shirt",
-  "level": 46
+  "level": 47
  },
  {
   "id": "pants_old",
@@ -897,7 +897,7 @@
   "colour": "4b6590",
   "tucks": false,
   "shelf": "jeans",
-  "level": 8
+  "level": 10
  },
  {
   "id": "pants_pelikat",
@@ -907,7 +907,7 @@
   "colour": "4f9a8a",
   "tucks": false,
   "shelf": "pants",
-  "level": 6
+  "level": 7
  },
  {
   "id": "pants_cargo",
@@ -917,7 +917,7 @@
   "colour": "7d7a55",
   "tucks": false,
   "shelf": "pants",
-  "level": 16
+  "level": 20
  },
  {
   "id": "pants_skirt",
@@ -927,7 +927,7 @@
   "colour": "2f6f74",
   "tucks": false,
   "shelf": "skirt",
-  "level": 13
+  "level": 16
  },
  {
   "id": "pants_office",
@@ -937,7 +937,7 @@
   "colour": "373d4c",
   "tucks": false,
   "shelf": "pants",
-  "level": 28
+  "level": 34
  },
  {
   "id": "pants_songket",
@@ -947,7 +947,7 @@
   "colour": "7a2338",
   "tucks": false,
   "shelf": "skirt",
-  "level": 30
+  "level": 36
  },
  {
   "id": "shoes_slipper",
@@ -1259,7 +1259,7 @@
   "designer": "Suprim",
   "tucks": true,
   "shelf": "tshirt",
-  "level": 44
+  "level": 45
  },
  {
   "id": "top_belacan",
@@ -1270,7 +1270,7 @@
   "designer": "Belacan",
   "tucks": false,
   "shelf": "shirt",
-  "level": 47
+  "level": 48
  },
  {
   "id": "top_lapis",
@@ -1281,7 +1281,7 @@
   "designer": "Luwi Viton",
   "tucks": false,
   "shelf": "shirt",
-  "level": 48
+  "level": 49
  },
  {
   "id": "pants_lapis",
@@ -1292,7 +1292,7 @@
   "designer": "Luwi Viton",
   "tucks": false,
   "shelf": "pants",
-  "level": 31
+  "level": 37
  },
  {
   "id": "shoes_belacan",
@@ -1400,7 +1400,7 @@
   "colour": "5a5d68",
   "shelf": "tshirt",
   "tucks": true,
-  "level": 4
+  "level": 5
  },
  {
   "id": "top_heart",
@@ -1410,7 +1410,7 @@
   "colour": "f6cfd6",
   "shelf": "tshirt",
   "tucks": true,
-  "level": 3
+  "level": 4
  },
  {
   "id": "top_burger",
@@ -1420,7 +1420,7 @@
   "colour": "2b3a4e",
   "shelf": "tshirt",
   "tucks": true,
-  "level": 6
+  "level": 7
  },
  {
   "id": "top_tiger",
@@ -1430,7 +1430,7 @@
   "colour": "26262e",
   "shelf": "tshirt",
   "tucks": true,
-  "level": 7
+  "level": 8
  },
  {
   "id": "top_overshirt",
@@ -1440,7 +1440,7 @@
   "colour": "4b7fb8",
   "shelf": "shirt",
   "tucks": true,
-  "level": 21
+  "level": 22
  },
  {
   "id": "top_palm",
@@ -1450,7 +1450,7 @@
   "colour": "f1ece0",
   "shelf": "shirt",
   "tucks": true,
-  "level": 16
+  "level": 17
  },
  {
   "id": "top_batik",
@@ -1460,7 +1460,7 @@
   "colour": "7a3b2a",
   "shelf": "shirt",
   "tucks": true,
-  "level": 28
+  "level": 29
  },
  {
   "id": "top_puff",
@@ -1470,7 +1470,7 @@
   "colour": "f3b9ad",
   "shelf": "blouse",
   "tucks": true,
-  "level": 8
+  "level": 9
  },
  {
   "id": "top_collar",
@@ -1480,7 +1480,7 @@
   "colour": "9fc3dd",
   "shelf": "blouse",
   "tucks": true,
-  "level": 11
+  "level": 12
  },
  {
   "id": "top_daisy",
@@ -1490,7 +1490,7 @@
   "colour": "f7cf5a",
   "shelf": "blouse",
   "tucks": true,
-  "level": 14
+  "level": 15
  },
  {
   "id": "top_bow",
@@ -1500,7 +1500,7 @@
   "colour": "fbf3ea",
   "shelf": "blouse",
   "tucks": true,
-  "level": 22
+  "level": 23
  },
  {
   "id": "top_ruffle",
@@ -1510,7 +1510,7 @@
   "colour": "cbb7e6",
   "shelf": "blouse",
   "tucks": true,
-  "level": 24
+  "level": 25
  },
  {
   "id": "top_cardigan",
@@ -1520,7 +1520,7 @@
   "colour": "e8a6b4",
   "shelf": "blouse",
   "tucks": true,
-  "level": 30
+  "level": 31
  },
  {
   "id": "jeans_skinny",
@@ -1530,7 +1530,7 @@
   "colour": "2f3444",
   "shelf": "jeans",
   "tucks": false,
-  "level": 11
+  "level": 13
  },
  {
   "id": "jeans_baggy",
@@ -1540,7 +1540,7 @@
   "colour": "7f9cc0",
   "shelf": "jeans",
   "tucks": false,
-  "level": 14
+  "level": 17
  },
  {
   "id": "jeans_ripped",
@@ -1550,7 +1550,7 @@
   "colour": "5f82ad",
   "shelf": "jeans",
   "tucks": false,
-  "level": 19
+  "level": 25
  },
  {
   "id": "jeans_ripbaggy",
@@ -1560,7 +1560,7 @@
   "colour": "a9bfd6",
   "shelf": "jeans",
   "tucks": false,
-  "level": 23
+  "level": 29
  },
  {
   "id": "skirt_denim",
@@ -1593,7 +1593,7 @@
   "shelf": "skirt",
   "tuck": true,
   "tucks": false,
-  "level": 7
+  "level": 8
  },
  {
   "id": "skirt_check",
@@ -1604,7 +1604,7 @@
   "shelf": "skirt",
   "tuck": true,
   "tucks": false,
-  "level": 12
+  "level": 14
  },
  {
   "id": "skirt_tulle",
@@ -1615,7 +1615,7 @@
   "shelf": "skirt",
   "tuck": true,
   "tucks": false,
-  "level": 22
+  "level": 28
  },
  {
   "id": "skirt_tier",
@@ -1626,7 +1626,7 @@
   "shelf": "skirt",
   "tuck": true,
   "tucks": false,
-  "level": 29
+  "level": 35
  },
  {
   "id": "dress_sun",
@@ -1637,7 +1637,7 @@
   "shelf": "dress",
   "full": true,
   "tucks": false,
-  "level": 19
+  "level": 20
  },
  {
   "id": "dress_flower",
@@ -1648,7 +1648,7 @@
   "shelf": "dress",
   "full": true,
   "tucks": false,
-  "level": 25
+  "level": 26
  },
  {
   "id": "dress_pinafore",
@@ -1659,7 +1659,7 @@
   "shelf": "dress",
   "full": true,
   "tucks": false,
-  "level": 29
+  "level": 30
  },
  {
   "id": "dress_polka",
@@ -1670,7 +1670,7 @@
   "shelf": "dress",
   "full": true,
   "tucks": false,
-  "level": 33
+  "level": 34
  },
  {
   "id": "dress_abaya",
@@ -1681,7 +1681,7 @@
   "shelf": "dress",
   "full": true,
   "tucks": false,
-  "level": 37
+  "level": 38
  },
  {
   "id": "dress_punjabi",
@@ -1692,7 +1692,7 @@
   "shelf": "dress",
   "full": true,
   "tucks": false,
-  "level": 38
+  "level": 39
  },
  {
   "id": "dress_cheongsam",
@@ -1703,7 +1703,7 @@
   "shelf": "dress",
   "full": true,
   "tucks": false,
-  "level": 39
+  "level": 40
  },
  {
   "id": "dress_kebaya",
@@ -1714,7 +1714,7 @@
   "shelf": "dress",
   "full": true,
   "tucks": false,
-  "level": 40
+  "level": 41
  },
  {
   "id": "dress_gown",
@@ -1725,7 +1725,7 @@
   "shelf": "dress",
   "full": true,
   "tucks": false,
-  "level": 45
+  "level": 46
  },
  {
   "id": "dress_channal",
@@ -1737,7 +1737,7 @@
   "full": true,
   "designer": "Channal",
   "tucks": false,
-  "level": 49
+  "level": 50
  },
  {
   "id": "hat_fitted",
@@ -1787,7 +1787,7 @@
   "colour": "3f7a78",
   "shelf": "shirt",
   "tucks": true,
-  "level": 12
+  "level": 13
  },
  {
   "id": "top_kugiran",
@@ -1797,7 +1797,7 @@
   "colour": "2b2c36",
   "shelf": "tshirt",
   "tucks": true,
-  "level": 9
+  "level": 10
  },
  {
   "id": "top_layer",
@@ -1807,7 +1807,7 @@
   "colour": "e0b64a",
   "shelf": "tshirt",
   "tucks": true,
-  "level": 17
+  "level": 18
  },
  {
   "id": "top_cord",
@@ -1817,7 +1817,7 @@
   "colour": "a5683c",
   "shelf": "shirt",
   "tucks": true,
-  "level": 26
+  "level": 27
  },
  {
   "id": "top_patch",
@@ -1827,7 +1827,7 @@
   "colour": "3f6a9a",
   "shelf": "shirt",
   "tucks": true,
-  "level": 31
+  "level": 32
  },
  {
   "id": "jeans_cuff",
@@ -1837,7 +1837,7 @@
   "colour": "2f3f5f",
   "shelf": "jeans",
   "tucks": false,
-  "level": 17
+  "level": 21
  },
  {
   "id": "jeans_wide",
@@ -1847,7 +1847,7 @@
   "colour": "8fb0cf",
   "shelf": "jeans",
   "tucks": false,
-  "level": 18
+  "level": 23
  },
  {
   "id": "jeans_carpenter",
@@ -1857,7 +1857,7 @@
   "colour": "c4a274",
   "shelf": "jeans",
   "tucks": false,
-  "level": 21
+  "level": 27
  },
  {
   "id": "jeans_star",
@@ -1867,7 +1867,7 @@
   "colour": "6b8fb8",
   "shelf": "jeans",
   "tucks": false,
-  "level": 27
+  "level": 33
  },
  {
   "id": "jeans_two",
@@ -1877,7 +1877,7 @@
   "colour": "3b4c6e",
   "shelf": "jeans",
   "tucks": false,
-  "level": 24
+  "level": 30
  },
  {
   "id": "tudung_shawl",
@@ -1917,7 +1917,7 @@
   "colour": "6f7f5a",
   "shelf": "blouse",
   "tucks": true,
-  "level": 20
+  "level": 21
  },
  {
   "id": "top_granny",
@@ -1927,7 +1927,7 @@
   "colour": "e9dcc0",
   "shelf": "blouse",
   "tucks": true,
-  "level": 34
+  "level": 35
  },
  {
   "id": "top_knit",
@@ -1937,7 +1937,7 @@
   "colour": "c97f5a",
   "shelf": "blouse",
   "tucks": false,
-  "level": 23
+  "level": 24
  },
  {
   "id": "top_tie",
@@ -1947,7 +1947,7 @@
   "colour": "d98a94",
   "shelf": "blouse",
   "tucks": true,
-  "level": 15
+  "level": 16
  },
  {
   "id": "top_linen",
@@ -1957,7 +1957,7 @@
   "colour": "dfe3d2",
   "shelf": "blouse",
   "tucks": false,
-  "level": 18
+  "level": 19
  },
  {
   "id": "skirt_cord",
@@ -1968,7 +1968,7 @@
   "shelf": "skirt",
   "tuck": true,
   "tucks": false,
-  "level": 9
+  "level": 11
  },
  {
   "id": "skirt_patch",
@@ -1979,7 +1979,7 @@
   "shelf": "skirt",
   "tuck": true,
   "tucks": false,
-  "level": 25
+  "level": 31
  },
  {
   "id": "skirt_satin",
@@ -1990,7 +1990,7 @@
   "shelf": "skirt",
   "tuck": true,
   "tucks": false,
-  "level": 15
+  "level": 19
  },
  {
   "id": "jeans_flower",
@@ -2000,7 +2000,7 @@
   "colour": "9dbad4",
   "shelf": "jeans",
   "tucks": false,
-  "level": 26
+  "level": 32
  },
  {
   "id": "pants_check",
@@ -2010,7 +2010,7 @@
   "colour": "a08a6a",
   "shelf": "pants",
   "tucks": false,
-  "level": 20
+  "level": 26
  },
  {
   "id": "top_samping",
@@ -2020,7 +2020,7 @@
   "colour": "3f8f6d",
   "shelf": "shirt",
   "tucks": false,
-  "level": 41
+  "level": 42
  },
  {
   "id": "pants_melayu",
@@ -2030,7 +2030,7 @@
   "colour": "3f8f6d",
   "shelf": "pants",
   "tucks": false,
-  "level": 10
+  "level": 12
  },
  {
   "id": "shoes_jepun",
@@ -2476,5 +2476,76 @@
   "shelf": "handbag",
   "tucks": false,
   "level": 9
+ },
+ {
+  "id": "sweat_grey",
+  "name": "Grey sweatpants",
+  "slot": "pants",
+  "price": 55,
+  "colour": "b3b1ab",
+  "shelf": "pants",
+  "tucks": false,
+  "level": 6
+ },
+ {
+  "id": "sweat_stripe",
+  "name": "Stripe sweatpants",
+  "slot": "pants",
+  "price": 80,
+  "colour": "3f6b57",
+  "shelf": "pants",
+  "tucks": false,
+  "level": 15
+ },
+ {
+  "id": "sweat_block",
+  "name": "Two tone sweatpants",
+  "slot": "pants",
+  "price": 105,
+  "colour": "3b4c6e",
+  "shelf": "pants",
+  "tucks": false,
+  "level": 24
+ },
+ {
+  "id": "jorts_blue",
+  "name": "Baggy jorts",
+  "slot": "pants",
+  "price": 65,
+  "colour": "8fb0cf",
+  "shelf": "jeans",
+  "tucks": false,
+  "level": 9
+ },
+ {
+  "id": "jorts_rip",
+  "name": "Ripped black jorts",
+  "slot": "pants",
+  "price": 85,
+  "colour": "3a3a42",
+  "shelf": "jeans",
+  "tucks": false,
+  "level": 18
+ },
+ {
+  "id": "jorts_work",
+  "name": "Worker jorts",
+  "slot": "pants",
+  "price": 95,
+  "colour": "c4a274",
+  "shelf": "jeans",
+  "tucks": false,
+  "level": 22
+ },
+ {
+  "id": "wear_towel",
+  "name": "Towel",
+  "slot": "top",
+  "price": 0,
+  "colour": "7fb0ad",
+  "shelf": "none",
+  "full": true,
+  "tucks": false,
+  "level": 2
  }
 ]
