@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- (c) 2026 mhdafqqq. All rights reserved. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kolumpo players</title><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="img/icon-192.png?cat"><link rel="apple-touch-icon" href="img/icon-180.png?cat">
+<style>
+@font-face { font-family: Fredoka; src: url(Fredoka.ttf); font-weight: 300 700; }
+:root { color-scheme: light; --ink: #3a2f4b; --soft: #6b5f73; --card: #fff9ee; --line: #eadcc2; --bar: #258a57; }
+* { box-sizing: border-box; } body { margin: 0; background: #f3e6cf; color: var(--ink); font: 400 16px/1.4 Fredoka, system-ui, sans-serif; } main { max-width: 1060px; margin: 0 auto; padding: 22px 16px 40px; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin-bottom: 14px; } h1 { margin: 0; font-size: 26px; } #when { color: var(--soft); } #when::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 7px; border-radius: 50%; background: var(--bar); } #when.bad::before { background: #b4452f; } header button { margin-left: auto; min-height: 44px; padding: 0 18px; border: 0; border-radius: 14px; background: var(--ink); color: #fff; font: 600 16px Fredoka, system-ui; cursor: pointer; } header button:disabled { opacity: .6; } button:focus-visible, summary:focus-visible { outline: 3px solid #2f6fb0; outline-offset: 2px; }
+section { background: var(--card); border-radius: 18px; padding: 16px 18px; min-width: 0; } h2 { margin: 0 0 2px; font-size: 18px; } section > p { margin: 0 0 12px; color: var(--soft); font-size: 15px; }
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 12px; } .tiles section { padding: 14px 18px; } .tiles b { display: block; font-size: 34px; font-weight: 600; line-height: 1.15; } .tiles span { color: var(--soft); font-size: 15px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } .wide { grid-column: 1 / -1; }
+.row { display: grid; grid-template-columns: var(--name, 76px) 1fr; align-items: center; gap: 10px; min-height: 32px; border-radius: 8px; } .row:hover { background: #f6ebd6; } .track { display: flex; align-items: center; gap: 8px; min-width: 0; } .fill { height: 18px; min-width: 3px; border-radius: 0 4px 4px 0; background: var(--bar); flex: none; } .row small { font-size: 15px; white-space: nowrap; } .row small i { color: var(--soft); font-style: normal; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; } th { font-weight: 500; color: var(--soft); font-size: 15px; } th, td { padding: 6px 8px; text-align: right; border-bottom: 1px solid var(--line); } th:first-child, td:first-child { text-align: left; } details { margin-top: 10px; } summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 500; } .scroll { overflow-x: auto; }
+footer { margin-top: 14px; color: var(--soft); font-size: 15px; } .none { color: var(--soft); }
+#stop { text-align: center; padding: 32px 18px; } #stop a { display: inline-grid; place-items: center; min-height: 48px; margin-top: 8px; padding: 0 22px; border-radius: 14px; background: var(--ink); color: #fff; font-weight: 600; text-decoration: none; } [hidden] { display: none !important; }
+@media (max-width: 720px) { .tiles { grid-template-columns: 1fr 1fr; } .two { grid-template-columns: 1fr; } }
+</style></head>
+<body><main>
+<header><h1>Kolumpo players</h1><span id="when" role="status">Loading</span><button id="now">Refresh</button></header>
+<section id="stop" hidden><h2></h2><p></p><a href="/">Open Kolumpo</a></section>
+<div id="all-of-it">
+<div class="tiles" id="tiles"></div>
+<div class="two">
+<section><h2>Which day are they on?</h2><p>Players on each game day now</p><div id="days"></div></section>
+<section><h2>Money</h2><p>The middle player on each game day</p><div id="money"></div></section>
+<section><h2>Richest players</h2><p>Money now, with their game day</p><div id="rich" style="--name:62px"></div><details><summary>Show the top 20</summary><div class="scroll" id="top"></div></details></section>
+<section><h2>Just finished a day</h2><p>The newest saves</p><div class="scroll" id="new"></div></section>
+<section><h2>Where players stop</h2><p>No day finished for 3 days or more</p><div id="gone"></div></section>
+<section><h2>Impossible money</h2><p>More than their shifts and gifts can give</p><div id="odd"></div></section>
+<section class="wide"><details><summary>Money for every day: lowest, middle, highest</summary><div class="scroll" id="all"></div></details></section>
+</div>
+<footer><span id="who"></span> A save arrives when a player finishes a day in the game, so somebody in the middle of a day shows up later. Not here: guests, your own game, and players who did not come back since the saves moved on 29 December 2026.</footer>
+</div>
+</main>
+<script type="module">
+// This page holds no numbers. On the web it asks the Worker with the Google login of the game (server/worker.js, /stats), and that answers only the maker. On the computer of the maker it asks tools/players.cjs.
+const home = ["localhost", "127.0.0.1"].includes(location.hostname) && location.pathname === "/", STOP = { login: ["Sign in first", "Open Kolumpo in this same browser and tap Save with Google. Then open this page again.", true], nothing: ["Nothing here", "This page is not for this account.", false] }; let auth = null;
+async function ask() {
+  if (home) { const r = await fetch("/data"); if (!r.ok) throw new Error("later"); return r.json(); }
+  const S = (await import("./settings.js")).SETTINGS, F = globalThis.KAMPITO_CLOUD; if (!auth) { if (F && location.hostname === "localhost") auth = F; else { const from = "https://www.gstatic.com/firebasejs/13.5.1/firebase-", [A, U] = await Promise.all([import(from + "app.js"), import(from + "auth.js")]), a = U.getAuth(A.initializeApp(S.firebase.app)); await a.authStateReady(); auth = { token: (again) => a.currentUser ? a.currentUser.getIdToken(again) : null }; } }
+  const go = async (again) => { const t = await auth.token(again); if (!t) throw new Error("login"); return fetch((F?.worker ?? S.saves.worker) + "/stats", { headers: { authorization: "Bearer " + t }, cache: "no-store" }); }; let r = await go(false); if (r.status === 401) r = await go(true); if (r.status === 401) throw new Error("login"); if (r.status === 404) throw new Error("nothing"); if (!r.ok) throw new Error("later"); return r.json();
+}
+const $ = (i) => document.getElementById(i), rm = (s, c = 0) => "RM" + (s / 100).toLocaleString("en", { minimumFractionDigits: c, maximumFractionDigits: c }), make = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x !== undefined) e.textContent = x; return e; };
+/** One bar for each line: [name, value, words, softer words] */
+function bars(box, list, none) { box = $(box); if (!list.length) return box.replaceChildren(make("div", "none", none)); const most = Math.max(1, ...list.map((l) => l[1])); box.replaceChildren(...list.map(([n, v, w, s]) => { const r = make("div", "row"), t = make("div", "track"), f = make("div", "fill"), a = make("small", "", w); f.style.width = `calc((100% - 150px) * ${v / most})`; if (!v) f.style.visibility = "hidden"; if (s) a.append(" ", make("i", "", s)); t.append(f, a); r.append(make("span", "", n), t); r.title = `${n}: ${w} ${s ?? ""}`; return r; })); }
+function table(box, head, rows, none) { if (!rows.length) return $(box).replaceChildren(make("div", "none", none)); const t = make("table"), line = (l, k) => { const r = make("tr"); r.append(...l.map((x) => make(k, "", x))); return r; }; t.append(line(head, "th"), ...rows.map((l) => line(l, "td"))); $(box).replaceChildren(t); }
+const ago = (m) => m < 1 ? "now" : m < 60 ? m + " min ago" : m < 1440 ? Math.floor(m / 60) + " h ago" : Math.floor(m / 1440) + " days ago"; let last = null, busy = false;
+async function load() {
+  if (busy) return; busy = true; $("now").disabled = true; $("now").textContent = "Loading"; try {
+    const d = await ask(); $("stop").hidden = true; $("all-of-it").hidden = false; last = Date.now();
+    $("tiles").replaceChildren(...[[d.all, "players with a Google save"], [d.hour, "finished a day in the last hour"], [d.today, "played today"], ["Day " + d.far, "is the furthest"]].map(([b, s]) => { const e = make("section"); e.append(make("b", "", typeof b === "number" ? b.toLocaleString("en") : b), make("span", "", s)); return e; }));
+    bars("days", d.groups.map((g) => [g.name, g.n, String(g.n), Math.round(g.n / d.all * 100) + "%"])); bars("money", d.groups.filter((g) => g.n).map((g) => [g.name, g.mid, rm(g.mid)])); bars("rich", d.top.slice(0, 8).map((p) => [p.no, p.sen, rm(p.sen), "day " + p.day])); table("top", ["Player", "Money", "Day", "Shifts", "Jobs open", "Home", "Version"], d.top.map((p) => [p.no, rm(p.sen, 2), p.day, p.shifts ?? "?", p.jobs ?? "?", p.home, p.app ?? "?"]));
+    table("new", ["Player", "Day", "Money", "When"], d.fresh.map((p) => [p.no, p.day, rm(p.sen), ago(p.min)]), "Nobody yet."); bars("gone", d.gone.map((g) => ["Day " + g.day, g.n, String(g.n)]), "Nobody yet. The saves moved on 29 December, so the first answer comes on 1 January."); table("odd", ["Player", "Money", "Why"], d.odd.map((p) => [p.no, rm(p.sen, 2), p.why]), "Nobody."); table("all", ["Day", "Players", "Lowest", "Middle", "Highest"], d.days.map((x) => [x.day, x.n, rm(x.low, 2), rm(x.mid, 2), rm(x.high, 2)]));
+    $("when").className = "";
+  } catch (e) { $("when").className = "bad"; const s = STOP[e?.message]; if (s) { last = null; $("stop").querySelector("h2").textContent = s[0]; $("stop").querySelector("p").textContent = s[1]; $("stop").querySelector("a").hidden = !s[2]; $("stop").hidden = false; $("all-of-it").hidden = true; } } busy = false; $("now").disabled = false; $("now").textContent = "Refresh"; said();
+}
+const said = () => { const bad = $("when").className, t = last && new Date(last).toLocaleTimeString("en", { hour: "numeric", minute: "2-digit" }); $("when").textContent = bad ? (t ? `No new answer. Numbers from ${t}` : !$("stop").hidden ? "" : home ? "No answer. Is the black window still open?" : "No answer. Check your internet") : last ? `Live, updated ${t}` : "Loading"; };
+$("who").textContent = home ? "Only on this computer." : "Only for your Google account."; $("all-of-it").hidden = true; $("now").onclick = load; load(); setInterval(() => { if (!document.hidden) load(); }, 60000); document.addEventListener("visibilitychange", () => { if (!document.hidden && Date.now() - last > 60000) load(); });
+</script></body></html>
