@@ -1,0 +1,2 @@
+/* (c) 2026 mhdafqqq. All rights reserved. */
+export const pics={icons:{}};export function show(o,n){const s=pics.icons[n];if(!s)return!1;const[c,i,t]=s;return o.style.cssText=`background-image:url(img/${c}.webp);background-size:800% 900%;background-position:${i/7*100}% ${t/8*100}%`,!0}
