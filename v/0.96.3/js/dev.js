@@ -1,0 +1,2 @@
+/* (c) 2026 mhdafqqq. All rights reserved. */
+const e="kampito.dev",o={home:"kampito.home",story:"kampito.story",other:"kampito.home.other"},t=e=>{try{return localStorage.getItem(e)}catch{return null}};export const dev={on:"1"===t(e),key(e){return o[e]+(this.on?".dev":"")},enter(){if(!this.on){if(!t(o.home+".dev")){const e=t(o.home);e&&localStorage.setItem(o.home+".dev",e),localStorage.setItem(o.story+".dev",t(o.story)??'{"done":true}')}localStorage.setItem(e,"1"),location.reload()}},leave(){try{localStorage.removeItem(e)}catch{}location.reload()}};
