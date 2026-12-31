@@ -1,0 +1,2 @@
+/* (c) 2026 mhdafqqq. All rights reserved. */
+export const CAR_AT={x:29,y:13,w:7,h:13};export const parked=e=>e.garage?.cars[e.garage.out]??null;export const ROADSIDE={x:4.17,z:1.49};export const spotOf=e=>e.sky?"under":e.side?"drive":2===e.level?"road":"away";
