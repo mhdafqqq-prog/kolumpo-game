@@ -1,0 +1,2 @@
+/* (c) 2026 mhdafqqq. All rights reserved. */
+import{specOf as r}from"./garage.js";export async function drawCar(a,o){if("siput"===a){const a=await(import("./car_things.js"));return{group:a.small(r(o)),box:a.BOX.clone(),small:!0}}const{dream:t}=await(import("./car_dream.js")),s=t(a,o);return{group:s,box:s.userData.box.clone(),small:!1}}
