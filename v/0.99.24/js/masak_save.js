@@ -1,0 +1,2 @@
+/* (c) 2026 mhdafqqq. All rights reserved. */
+export const DISHES=["telur","nasi","kangkung","mee","ckt"];export const safeMasak=e=>e&&"object"==typeof e?{n:Number.isInteger(e.n)&&e.n>0?e.n:0,fed:Number.isInteger(e.fed)?e.fed:0,dishes:Object.fromEntries(DISHES.map(n=>[n,e.dishes?.[n]]).filter(([,e])=>Number.isInteger(e)&&e>0))}:null;
